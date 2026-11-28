@@ -10,10 +10,6 @@ export function Home() {
           {profile.name}
         </h1>
 
-        <p className="mt-8 max-w-xl text-xl leading-relaxed text-ink sm:text-2xl">
-          {profile.bio}
-        </p>
-
         <nav aria-label="Social links" className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-3">
           {links.map((link) => (
             <a
