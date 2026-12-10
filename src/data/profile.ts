@@ -46,6 +46,17 @@ export interface Project {
 // Newest first, so the story reads backwards from where I am now to where it started.
 export const projects: Project[] = [
   {
+    name: 'SkinTurn',
+    tagline: 'AI skin analysis',
+    date: 'November 2026',
+    logo: '/projects/skinturn.png',
+    href: 'https://apps.apple.com/app/apple-store/id6831892188?pt=127210914&ct=untreu_me&mt=8',
+    story:
+      'The first vertical app built on the Altair engine. One selfie a day scores seven areas of your face, from redness and dark spots to fine lines, and tracks how each one changes. Over the weeks, it shows which of the products you already own are actually working, and which ones shouldn’t share a night.',
+    stack: ['swift', 'go', 'postgresql', 'docker', 'googlecloud'],
+    link: { kind: 'app-store', label: 'View on the App Store', previews: ['/projects/previews/skinturn-1.jpg', '/projects/previews/skinturn-2.jpg', '/projects/previews/skinturn-3.jpg'] },
+  },
+  {
     name: 'Altair',
     tagline: 'AI health & diet coach',
     date: 'August 2026',
