@@ -10,7 +10,7 @@ export function Home() {
           {profile.name}
         </h1>
 
-        <nav aria-label="Links" className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-3">
+        <nav aria-label="Social links" className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-3">
           {links.map((link) => (
             <a
               key={link.label}
@@ -23,13 +23,6 @@ export function Home() {
               <span aria-hidden> ↗</span>
             </a>
           ))}
-          <Link
-            to="/portfolio"
-            className="text-base underline decoration-line underline-offset-4 hover:decoration-ink"
-          >
-            Portfolio
-            <span aria-hidden> →</span>
-          </Link>
         </nav>
       </div>
 
