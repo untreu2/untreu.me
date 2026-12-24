@@ -5,6 +5,7 @@ import { altairLegal, easyBurnLegal, legal, posts } from './content'
 import { Article } from './pages/Article'
 import { Home } from './pages/Home'
 import { NotFound } from './pages/NotFound'
+import { Portfolio } from './pages/Portfolio'
 
 const AltairServer = lazy(() => import('./pages/AltairServer').then((module) => ({ default: module.AltairServer })))
 
@@ -13,6 +14,7 @@ export default function App() {
     <Layout>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/portfolio" element={<Portfolio />} />
         <Route
           path="/posts/:slug"
           element={<Article collection={posts} />}

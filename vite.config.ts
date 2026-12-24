@@ -17,6 +17,7 @@ function spaFallback(): Plugin {
         // Legal URLs must return successful direct responses on GitHub Pages,
         // including when opened from the iOS app or checked by a store crawler.
         for (const route of [
+          'portfolio',
           'floyd/privacy',
           'altair/privacy',
           'altair/health-privacy',
