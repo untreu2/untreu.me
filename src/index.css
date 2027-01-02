@@ -121,3 +121,10 @@
 .prose hr {
   @apply my-10 border-line;
 }
+
+.essay .prose {
+  @apply font-display text-xl leading-relaxed text-ink sm:text-[1.375rem] sm:leading-relaxed;
+}
+.essay .prose h3 {
+  @apply mt-8 font-sans text-lg;
+}

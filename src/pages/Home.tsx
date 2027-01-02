@@ -1,5 +1,3 @@
-import { Link } from 'react-router-dom'
-import { posts } from '../content'
 import { links, profile, projects, tech } from '../data/profile'
 
 export function Home() {
@@ -132,33 +130,6 @@ export function Home() {
           ))}
         </ul>
       </section>
-
-
-      {posts.length > 0 && (
-        <div className="animate-fade-up border-t border-ink pt-3">
-          <h2 className="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-muted">
-            Writing
-          </h2>
-          <ul>
-            {posts.map((entry) => (
-              <li key={entry.slug}>
-                <Link
-                  to={`/posts/${entry.slug}`}
-                  className="group grid border-b border-line py-5 sm:grid-cols-[1fr_2fr] sm:gap-8"
-                >
-                  <h3 className="text-xl font-semibold text-ink">
-                    {entry.title}
-                  </h3>
-                  <p className="mt-1 text-base text-muted transition-colors group-hover:text-ink sm:mt-0">
-                    {entry.description}
-                  </p>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-
     </section>
   )
 }

@@ -5,11 +5,6 @@ export interface Entry {
   body: string
 }
 
-// Posts are ordered newest-first for the index listing. Add entries here and
-// create a matching markdown file in ./posts/<slug>.md, then import it with
-// `?raw` and reference it as the entry `body`.
-export const posts: Entry[] = []
-
 import floydPrivacy from './legal/FloydPrivacy.md?raw'
 import altairPrivacy from './legal/AltairPrivacy.md?raw'
 import altairHealthPrivacy from './legal/AltairHealthPrivacy.md?raw'

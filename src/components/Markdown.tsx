@@ -7,13 +7,15 @@ export function Markdown({ children }: { children: string }) {
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
         components={{
-          img: () => null,
-          a: ({ href, children, ...props }) => {
+          img: ({ src, alt }) => typeof src === 'string' && /^images\/[a-z0-9-]+\.(jpg|png)$/.test(src)
+            ? <img src={`/essays/${src}`} alt={alt ?? ''} className="mx-auto h-auto max-w-full" />
+            : null,
+          a: ({ href, children, title }) => {
             const isExternal = /^https?:\/\//.test(href ?? '')
             return (
               <a
                 href={href}
-                {...props}
+                title={title}
                 {...(isExternal
                   ? { target: '_blank', rel: 'noreferrer noopener' }
                   : {})}
