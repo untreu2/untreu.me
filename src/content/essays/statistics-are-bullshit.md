@@ -1,7 +1,5 @@
 # Statistics Are Bullshit
 
-![Statistics Are Bullshit](images/statistics-are-bullshit.jpg)
-
 I've noticed that people tend to spend a ton of time planning things before actually doing anything. And they're usually planning for the very near future.
 
 I'm obviously not entirely against making plans. I think it's good to know where you're starting from and where you'd like to end up. It gives you a better idea of where you are and helps you make better decisions going forward.
@@ -67,3 +65,5 @@ I find this quite interesting.
 The alternative people generally offer me after explaining how difficult it is to get something I want is to want something else.
 
 I guess this is why one of the things I value most in people is their willingness to think very differently from everyone around them.
+
+![Statistics Are Bullshit](images/statistics-are-bullshit.jpg)

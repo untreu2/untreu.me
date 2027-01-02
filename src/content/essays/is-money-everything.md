@@ -1,7 +1,5 @@
 # Is Money Everything?
 
-![Is Money Everything?](images/is-money-everything.jpg)
-
 After writing How to Escape Poverty, I wanted to put together all my thoughts on this.
 
 Because once you're past zero, the questions you ask yourself about life get bigger.
@@ -83,3 +81,5 @@ But when I say I want to make a lot of money, is my only dream to see a number g
 I obviously have ambitions that go far beyond that.
 
 That's exactly why I care so much about money.
+
+![Is Money Everything?](images/is-money-everything.jpg)

@@ -1,7 +1,5 @@
 # A Shorter List for 2027
 
-![A Shorter List for 2027](images/a-shorter-list-for-2027.jpg)
-
 Before I take the first step toward anything, whether it's starting a business, getting into a relationship, or making a decision involving my family, friends, or girlfriend, the first question I ask myself is what I'm willing to give up for it.
 
 This is a pretty good indicator of how important something actually is to you. Because wanting something also means not wanting certain other things. Think about what it means to love someone, for example. I think a big part of loving someone is being willing to do things for that person that you wouldn't do for other people.
@@ -51,3 +49,5 @@ I'm sure a lot of you are making lists of things you want to accomplish in the c
 You'll probably end up with a much shorter list.
 
 If you want something, learn not to want a whole lot of other things.
+
+![A Shorter List for 2027](images/a-shorter-list-for-2027.jpg)

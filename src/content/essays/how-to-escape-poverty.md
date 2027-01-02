@@ -1,7 +1,5 @@
 # How to Escape Poverty
 
-![How to Escape Poverty](images/how-to-escape-poverty.jpg)
-
 I went from being broke to making \$15,000 a month while I was still in college.
 
 I'm writing this for young people who come from a poor background like mine. It's possible to make enough money to retire your parents in a few years. You'd be surprised at how easily money can solve so many of your problems. After that, you can either focus on yourself or take things to the next level.
@@ -49,3 +47,5 @@ You can think of this as something of a journal entry rather than a roadmap. The
 But there's one thing worth remembering. If you make the same decisions and take the same actions as the average person, you'll end up being an average person yourself.
 
 Differentiate.
+
+![How to Escape Poverty](images/how-to-escape-poverty.jpg)
