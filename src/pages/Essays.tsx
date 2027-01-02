@@ -43,6 +43,9 @@ function EssaysIndex() {
           </li>
         ))}
       </ul>
+      <p className="mt-10 text-sm leading-relaxed text-muted">
+        I’ve been writing and publishing regularly since 2022. These will probably stay here :)
+      </p>
     </section>
   )
 }
