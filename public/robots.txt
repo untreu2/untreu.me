@@ -1,3 +1,0 @@
-User-agent: *
-Disallow: /essays/images/
-Disallow: /blog/images/
